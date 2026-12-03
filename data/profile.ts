@@ -3,7 +3,7 @@ const configuredSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "");
 export const siteConfig = {
   name: "Ahmad Khan",
   title: "Senior Full-Stack Software Engineer",
-  url: configuredSiteUrl || "https://ahmadkhanportfolio.vercel.app",
+  url: configuredSiteUrl || "https://ahmadkhan-portfolio.vercel.app",
   description:
     "Ahmad Khan is a Senior Full-Stack Software Engineer specializing in React.js, Next.js, Node.js, MERN stack development, backend APIs and e-commerce integrations.",
   email: "ahmadkhandev44@gmail.com",

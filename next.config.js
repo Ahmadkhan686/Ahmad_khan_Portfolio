@@ -4,6 +4,10 @@ const nextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
   },
+  async rewrites() {
+    // Stable share image path for crawlers (LinkedIn/WhatsApp).
+    return [{ source: "/og.png", destination: "/opengraph-image" }];
+  },
   async headers() {
     return [
       {
@@ -15,6 +19,19 @@ const nextConfig = {
             key: "Permissions-Policy",
             value: "camera=(), microphone=(), geolocation=()",
           },
+        ],
+      },
+      {
+        source: "/og.png",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=86400, immutable" },
+          { key: "Content-Type", value: "image/png" },
+        ],
+      },
+      {
+        source: "/opengraph-image",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=86400" },
         ],
       },
     ];

@@ -38,17 +38,14 @@ export const metadata: Metadata = {
     description: siteConfig.description,
     images: [
       {
-        url: "/opengraph-image",
+        // Absolute static URL — LinkedIn/WhatsApp handle this more reliably than
+        // the dynamic /opengraph-image route.
+        url: `${siteConfig.url}/og.png`,
+        secureUrl: `${siteConfig.url}/og.png`,
         width: 1200,
         height: 630,
         alt: `${siteConfig.name} — ${siteConfig.title}`,
         type: "image/png",
-      },
-      {
-        url: siteConfig.profileImage,
-        width: 800,
-        height: 1000,
-        alt: `${siteConfig.name}, ${siteConfig.title}`,
       },
     ],
   },
@@ -56,14 +53,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${siteConfig.name} | ${siteConfig.title}`,
     description: siteConfig.description,
-    images: [
-      {
-        url: "/twitter-image",
-        width: 1200,
-        height: 630,
-        alt: `${siteConfig.name} — ${siteConfig.title}`,
-      },
-    ],
+    images: [`${siteConfig.url}/og.png`],
   },
   robots: {
     index: true,
