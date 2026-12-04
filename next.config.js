@@ -6,7 +6,7 @@ const nextConfig = {
   },
   async rewrites() {
     // Stable share image path for crawlers (LinkedIn/WhatsApp).
-    return [{ source: "/og.png", destination: "/opengraph-image" }];
+    return [{ source: "/profile.png", destination: "/opengraph-image" }];
   },
   async headers() {
     return [
@@ -22,7 +22,7 @@ const nextConfig = {
         ],
       },
       {
-        source: "/og.png",
+        source: "/profile.png",
         headers: [
           { key: "Cache-Control", value: "public, max-age=86400, immutable" },
           { key: "Content-Type", value: "image/png" },
