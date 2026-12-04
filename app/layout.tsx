@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import { Inter } from "next/font/gole";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { Footer } from "@/components/layout/Footer";
@@ -15,7 +15,7 @@ const inter = Inter({
   variable: "--font-inter",
 });
 
-const themeScript = `(function(){try{var stored=localStorage.getItem("theme");var theme=stored==="light"||stored==="dark"?stored:(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.classList.toggle("dark",theme==="dark");document.documentElement.style.colorScheme=theme;}catch(e){}})();`;
+const themeScript = `(function(){try{var stored=localStorage.getItem("theme");var theme=stored==="light"||stored==="dark"?stored:(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.classList.tgle("dark",theme==="dark");document.documentElement.style.colorScheme=theme;}catch(e){}})();`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
       {
         // Absolute static URL — LinkedIn/WhatsApp handle this more reliably than
         // the dynamic /opengraph-image route.
-        url: `${siteConfig.url}/og.png`,
-        secureUrl: `${siteConfig.url}/og.png`,
+        url: `${siteConfig.url}/.png`,
+        secureUrl: `${siteConfig.url}/.png`,
         width: 1200,
         height: 630,
         alt: `${siteConfig.name} — ${siteConfig.title}`,
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${siteConfig.name} | ${siteConfig.title}`,
     description: siteConfig.description,
-    images: [`${siteConfig.url}/og.png`],
+    images: [`${siteConfig.url}/.png`],
   },
   robots: {
     index: true,
