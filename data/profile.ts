@@ -18,7 +18,7 @@ export const siteConfig = {
    * The file in /public is the existing resume. Do not present it under a new
    * senior-title filename until an updated PDF is added.
    */
-  resumeDownloadName: "Ahmad_Khan_Resume.pdf",
+  resumeDownloadName: "Resume.pdf",
   profileImage: "/profile.png",
   /** January 2022. Month index is 0-based for Date#getMonth. */
   careerStartYear: 2022,
