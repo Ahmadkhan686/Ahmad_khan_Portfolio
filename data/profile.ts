@@ -12,7 +12,7 @@ export const siteConfig = {
   location: "Lahore, Pakistan",
   availability: "Open to Full-Time & Remote Opportunities",
   github: "https://github.com/Ahmadkhan686",
-  linkedin: "https://www.linkedin.com/in/ahmad-khan-34b042397/",
+  linkedin: "https://www.linkedin.com/in/ahmadkhan-dev/",
   resumeUrl: "/resume.pdf",
   /**
    * The file in /public is the existing resume. Do not present it under a new
