@@ -13,7 +13,7 @@ export const siteConfig = {
   availability: "Open to Full-Time & Remote Opportunities",
   github: "https://github.com/Ahmadkhan686",
   linkedin: "https://www.linkedin.com/in/ahmadkhan-dev/",
-  resumeUrl: "/Resume.pdf",
+  resumeUrl: "Resume.pdf",
   /**
    * The file in /public is the existing resume. Do not present it under a new
    * senior-title filename until an updated PDF is added.
